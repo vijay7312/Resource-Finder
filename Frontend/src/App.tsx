@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 
 import Home from "./pages/home";
-import Restaurants from "./pages/Restaurants";
+import Restaurants from "./pages/restaurants";
 import Hospitals from "./pages/hospitals";
 import Colleges from "./pages/colleges";
 import Login from "./pages/login";

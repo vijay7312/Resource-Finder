@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Cards from "../components/cards";
+import Cards from "../components/Cards";
 
 export default function Colleges() {
   const [region, setRegion] = useState("");
