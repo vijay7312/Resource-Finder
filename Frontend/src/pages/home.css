@@ -1,0 +1,42 @@
+.home {
+  height: 90vh;
+  background: linear-gradient(180deg, #020024, #090979, #00d4ff);
+  color: white;
+  text-align: center;
+  padding-top: 120px;
+}
+
+.home span {
+  color: #5ee7df;
+}
+
+.home-buttons {
+  margin-top: 40px;
+}
+
+.home-buttons a {
+  margin: 10px;
+  padding: 14px 24px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.home-buttons a:hover {
+  background: white;
+  color: black;
+}
+
+.floating {
+  font-size: 40px;
+  margin-top: 60px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
